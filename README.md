@@ -57,6 +57,36 @@
 
 ---
 
+## ⭐ Main Project
+
+<table>
+<tr>
+<td width="55%">
+<a href="https://github.com/rhlfur2055-prog/workstation"><img src="assets/workstation-home.png" alt="workstation" /></a>
+</td>
+<td width="45%" valign="top">
+
+### [🗂️ 워크스테이션](https://github.com/rhlfur2055-prog/workstation)
+
+사내 PC 한 대에 설치해 쓰는 **올인원 팀 업무 공간**
+
+- 업무 보드 · 간트 일정 · 채팅 · 문서 · 과제 · 온보딩
+- 외부 npm 패키지 **0개**, 단일 HTML 빌드
+- PDF · DOCX · XLSX · PPTX · HWP 브라우저 뷰어
+- scrypt · CSRF · 해시 세션 · 감사 로그
+- PWA · Electron 데스크톱
+- `node:test` 208개 시험
+
+<img src="https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white" />
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
+<img src="https://img.shields.io/badge/Electron-47848F?style=flat-square&logo=electron&logoColor=white" />
+
+</td>
+</tr>
+</table>
+
+---
+
 ## 📌 Featured Projects
 
 | Project | Description | Stack |
