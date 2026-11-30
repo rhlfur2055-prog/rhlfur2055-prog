@@ -1,13 +1,13 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A66C2,100:00C2A8&height=200&section=header&text=rhlfur2055-prog&fontSize=44&fontColor=ffffff&fontAlignY=36&desc=AI%20Agent%20%C2%B7%20Ontology%20%C2%B7%20Medical%20Imaging%20QC&descAlignY=58&descSize=18&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A66C2,100:00C2A8&height=200&section=header&text=rhlfur2055-prog&fontSize=44&fontColor=ffffff&fontAlignY=36&desc=AI%20Agent%20%C2%B7%20Ontology%20%C2%B7%20Automation&descAlignY=58&descSize=18&animation=fadeIn" width="100%" />
 
 <!-- <a href="https://www.linkedin.com/in/LINKEDIN_ID/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a> -->
 <a href="https://github.com/rhlfur2055-prog"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
 <img src="https://komarev.com/ghpvc/?username=rhlfur2055-prog&color=0A66C2&style=for-the-badge&label=VIEWS" />
 
 <a href="https://github.com/rhlfur2055-prog">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=0A66C2&center=true&vCenter=true&width=640&lines=AI+drafts%2C+humans+approve%2C+code+verifies.;Claude+Tool+Use+%C2%B7+MCP+%C2%B7+Workflow+Automation;Ontology+%C2%B7+Knowledge+Graph+%C2%B7+Cited+RAG;DICOM+%C2%B7+Lower-limb+Alignment+QC+%C2%B7+YOLO" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=0A66C2&center=true&vCenter=true&width=640&lines=AI+drafts%2C+humans+approve%2C+code+verifies.;Claude+Tool+Use+%C2%B7+MCP+%C2%B7+Workflow+Automation;Ontology+%C2%B7+Knowledge+Graph+%C2%B7+Cited+RAG;Computer+Vision+%C2%B7+YOLO11" />
 </a>
 
 </div>
@@ -18,7 +18,6 @@
 
 - 🤖 **LLM 에이전트** — Claude tool use · MCP 기반, 사람 승인 루프가 들어간 업무 자동화
 - 🕸️ **온톨로지 / 지식그래프** — RDF · SPARQL · 출처 붙는 RAG · 접근 등급 기반 답변 제어
-- 🩻 **의료영상 QC** — DICOM 메타데이터 · 하지정렬 지표(HKAA · JLCA · WBLR) 이상탐지 규칙
 - 👁️ **컴퓨터비전** — YOLO11 기반 객체 검출
 - 🛠️ **원칙** — 외부 의존성 최소화 · 실제 데이터 검증 · 재현 가능한 코드
 
@@ -52,7 +51,6 @@
 <img src="https://img.shields.io/badge/React%20Flow-FF0072?style=flat-square&logo=reactflow&logoColor=white" />
 <img src="https://img.shields.io/badge/Slack%20API-4A154B?style=flat-square&logo=slack&logoColor=white" />
 <img src="https://img.shields.io/badge/Google%20Sheets-34A853?style=flat-square&logo=googlesheets&logoColor=white" />
-<img src="https://img.shields.io/badge/DICOM-005A9C?style=flat-square" />
 <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" />
 
 </div>
